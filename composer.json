@@ -1,5 +1,4 @@
 {
-
   "name": "sunnysideup/typography",
   "type": "silverstripe-vendormodule",
   "description": "Add a typography test page to your silverstripe website / application.",
@@ -24,7 +23,7 @@
     }
   ],
   "require": {
-    "silverstripe/framework": "^6.0"
+    "silverstripe/framework": "^6.3.10"
   },
   "extra": {
     "expose": [
@@ -37,4 +36,3 @@
     }
   }
 }
-
