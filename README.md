@@ -8,13 +8,16 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/typography/d/monthly)](https://packagist.org/packages/sunnysideup/typography)
 
 
-## Documentation
+## TL;DR
 
+This module helps you to review form and typography
+formatting on a Silverstripe Website.
 
+### USAGE
 
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/typography/classes.xhtml)
+Go to http://www.foor.bar/typo to review your typography expresssions.
+
+Relies on the typography concept as promoted by Silverstripe, see: https://docs.silverstripe.org/en/4/developer_guides/customising_the_admin_interface/typography/
 
 
 ## Requirements
